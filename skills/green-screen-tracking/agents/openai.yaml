@@ -1,0 +1,4 @@
+interface:
+  display_name: "绿幕跟踪换屏"
+  short_description: "逐帧跟踪设备绿幕，替换图片或视频，保留前景遮挡和原片声音，支持批量换图"
+  default_prompt: "请用 $green-screen-tracking 将视频里平板的绿幕替换为我提供的素材，保留遮挡和原声，检查结尾清晰度。"
